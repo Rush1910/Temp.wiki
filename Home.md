@@ -6,3 +6,4 @@
 ![image4-product (1)](https://github.com/Rush1910/Temp/assets/121183085/4e2e0e8c-15cf-4bd6-bf09-186145567cef)
 ![image5-product (1)](https://github.com/Rush1910/Temp/assets/121183085/c43f7402-8ad6-4427-931a-43088f5fa06b)
 ![image6-product (1)](https://github.com/Rush1910/Temp/assets/121183085/d20a859b-a1fc-4f0a-bbd6-9aeea491193a)
+![promocolor](https://github.com/Rush1910/Temp/assets/121183085/14ba7832-e2ff-451c-b635-610fb5d34185)
